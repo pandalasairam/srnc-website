@@ -88,7 +88,7 @@ const RippleMaterial = ({ images }: { images: HTMLImageElement[] }) => {
     return () => window.removeEventListener('mousemove', handleMouseMove);
   }, [points]);
 
-  useFrame((state, delta) => {
+  useFrame((_, delta) => {
     for (let i = 0; i < MAX_POINTS; i++) {
       if (points[i].z < 1.0) {
         points[i].z += delta * 0.5;
